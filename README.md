@@ -23,11 +23,11 @@ M(A0) and K(A0) from the trajectory, then the kernel Γ(t) from the correlations
 ## Repository layout
 
 ```
-code/
+Code/
   01_msd.py                     # stage 1: conditional MSD (numba, parallel)
   02_correlations.py            # stage 2: conditional correlations (numba, parallel)
   03_memory_extraction.ipynb    # stage 3: M(A0), K(A0), kernels, fits, plots
-figures/
+Figures/
   ala9_correlations.pdf
   ala9_mem.pdf
   ala9_msd_combined.pdf
