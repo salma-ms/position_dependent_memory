@@ -24,16 +24,13 @@ M(A0) and K(A0) from the trajectory, then the kernel Γ(t) from the correlations
 
 ```
 code/
-  01\\\_msd.py                  # stage 1: conditional MSD (numba, parallel)
-  02\\\_correlations.py         # stage 2: conditional correlations (numba, parallel)
-  03\\\_memory\\\_extraction.ipynb     # stage 3: M(A0), K(A0), kernels, fits, plots
+  01_msd.py                     # stage 1: conditional MSD (numba, parallel)
+  02_correlations.py            # stage 2: conditional correlations (numba, parallel)
+  03_memory_extraction.ipynb    # stage 3: M(A0), K(A0), kernels, fits, plots
 figures/
-
-&#x20; ala9\\\_correlations.pdf
-
-&#x20; ala9\\\_mem.pdf
-
-&#x20; ala9\\\_msd\\\_combined.pdf
+  ala9_correlations.pdf
+  ala9_mem.pdf
+  ala9_msd_combined.pdf
 requirements.txt
 ```
 
@@ -41,13 +38,14 @@ requirements.txt
 
 ```bash
 pip install -r requirements.txt
-export ALA9\\\_DATA\\\_DIR=/path/to/trajectories     # default: ./data
+export ALA9_DATA_DIR=/path/to/trajectories     # default: ./data
 
-python code/01\\\_msd.py -p 10000 -t 0.25         # GLE-simulation MSDs
-python code/02\\\_correlations.py --corr cxv      # cxv | cvv | cav | cjv
+python code/01_msd.py -p 10000 -t 0.25         # GLE-simulation MSDs
+python code/02_correlations.py --corr cxv      # cxv | cvv | cav | cjv
 ```
 
 Both scripts write `.npy` files to the working directory, which the notebooks read.
+
 
 ## Data
 
